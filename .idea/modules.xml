@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/cardgame/cardgame.iml" filepath="$PROJECT_DIR$/cardgame/cardgame.iml" />
       <module fileurl="file://$PROJECT_DIR$/matchmakingsystem/matchmakingsystem.iml" filepath="$PROJECT_DIR$/matchmakingsystem/matchmakingsystem.iml" />
       <module fileurl="file://$PROJECT_DIR$/ooad-practice.iml" filepath="$PROJECT_DIR$/ooad-practice.iml" />
       <module fileurl="file://$PROJECT_DIR$/showdown/showdown.iml" filepath="$PROJECT_DIR$/showdown/showdown.iml" />

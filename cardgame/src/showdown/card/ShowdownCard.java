@@ -1,23 +1,26 @@
 package showdown.card;
 
 
-public class Card implements Comparable<Card> {
+import common.AbstractCard;
+
+public class ShowdownCard extends AbstractCard<ShowdownCard> {
 
     private final Suit suit;
     private final Rank rank;
 
-    public Card(Suit suit, Rank rank) {
+    public ShowdownCard(Suit suit, Rank rank) {
         this.suit = suit;
         this.rank = rank;
     }
 
     @Override
-    public int compareTo(Card o) {
+    public int compareTo(ShowdownCard o) {
         if (this.rank != o.rank) {
             return this.rank.compareTo(o.rank);
         }
         return this.suit.compareTo(o.suit);
     }
+
 
     @Override
     public String toString() {

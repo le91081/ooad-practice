@@ -1,23 +1,23 @@
 package uno.game;
 
-import uno.card.Card;
+import uno.card.UnoCard;
 
 import java.util.LinkedList;
 import java.util.List;
 
 public class Table {
 
-    private final LinkedList<Card> cards = new LinkedList<>();
+    private final LinkedList<UnoCard> cards = new LinkedList<>();
 
-    public void addCard(Card card) {
+    public void addCard(UnoCard card) {
         cards.add(card);
     }
 
-    public Card getTopCard() {
+    public UnoCard getTopCard() {
         return cards.getLast();
     }
 
-    public List<Card> getAllExceptTopCard() {
+    public List<UnoCard> getAllExceptTopCard() {
         return cards.subList(0, cards.size() - 1);
     }
 

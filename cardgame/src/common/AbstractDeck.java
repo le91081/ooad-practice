@@ -11,7 +11,7 @@ public abstract class AbstractDeck<C extends AbstractCard<C>> {
         initializeDeck();
     }
 
-    public abstract void initializeDeck();
+    protected abstract void initializeDeck();
 
     public C drawCard() {
         if (cards.isEmpty()) {
